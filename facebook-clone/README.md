@@ -1,10 +1,11 @@
 # Facebook Clone — WEB101 Practical Assignment 1
+## Assignment Repository link https://github.com/02250353cst-wq/02250353_WEB101_PA1.git
 
 the recreation of Facebook's News Feed page built with **React (Vite)** and **Tailwind CSS**. No external component libraries — all UI is composed from custom reusable React components styled entirely with Tailwind utility classes.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ```bash
 # 1. Install dependencies
@@ -19,7 +20,7 @@ http://localhost:5173
 
 ---
 
-## 🎯 Functionality
+## Functionality
 
 | Feature | Description |
 |---|---|
